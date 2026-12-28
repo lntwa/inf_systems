@@ -1,0 +1,29 @@
+[
+  {
+    "name": "Northern Lights",
+    "coordinates": {"x": 12, "y": 45},
+    "genre": "SOUL",
+    "numberOfParticipants": 4,
+    "singlesCount": 7,
+    "description": "Санкт-Петербург",
+    "bestAlbum": {"name": "Beyond the Bay", "tracks": 10},
+    "albumsCount": 2,
+    "frontMan": {
+      "name": "Алексей",
+      "eyeColor": "BLUE",
+      "hairColor": "BLACK",
+      "location": {"x": 1, "y": 2, "z": 3},
+      "birthday": "2000-01-15T00:00:00",
+      "nationality": "RUSSIA"
+    }
+  },
+  {
+    "name": "Night Ferry",
+    "coordinates": {"x": 170, "y": -3},
+    "genre": "BLUES",
+    "singlesCount": 3,
+    "description": "Дуэт",
+    "albumsCount": 1,
+    "frontMan": {"name": "Мария"}
+  }
+]
